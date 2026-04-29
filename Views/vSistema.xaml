@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="equishpeTra2.Views.vSistema"
+             Title="vSistema">
+    <ScrollView>
+    <VerticalStackLayout
+         Spacing="15"
+         Padding="20"
+        Background="White">
+        <Label 
+            Text="SISTEMA DE CALIFICACIONES"
+            FontSize="50"
+            FontAttributes="Bold"
+            TextColor="Black"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Image Source="uisrael.png" 
+            WidthRequest="400"
+            HeightRequest="150"
+            HorizontalOptions="Center"
+            VerticalOptions="Start" />
+        <Label 
+      Text="Selecciona un estudiante"
+      TextColor="Black"
+      FontSize="17"
+      VerticalOptions="Start" 
+      HorizontalOptions="Start" />
+        <Picker x:Name="pkNombre"
+               BackgroundColor="White">
+            <Picker.Items>
+                <x:String>Juan Perez</x:String>
+                <x:String>Erik Quishpe</x:String>
+                <x:String>Luis Sanchez</x:String>
+                <x:String>Amanda Parra</x:String>
+                <x:String>Miguel Carrera</x:String>
+            </Picker.Items>
+        </Picker>
+        <Label 
+                Text="PRIMER PARCIAL"
+                FontAttributes="Bold"
+                TextColor="DarkBlue"
+            FontSize="20"/>
+        
+                <Entry x:Name="txtNotaseguimiento1"
+                 Placeholder="Ingresa la nota de Seguimiento 1"
+                 Keyboard="Numeric" 
+                 BackgroundColor="White" 
+                       HeightRequest="45"
+                       Margin="0,5"/>
+       
+              
+                 <Entry x:Name="txtExamen1"
+                 Placeholder="Ingresa la nota del Examen 1"
+                 Keyboard="Numeric" 
+                 BackgroundColor="White"/>
+
+        <Label 
+                 Text="SEGUNDO PARCIAL"
+                FontAttributes="Bold"
+                TextColor="DarkBlue"
+            FontSize="20"/>
+
+
+        <Entry x:Name="txtNotaseguimiento2"
+                 Placeholder="Ingresa la nota de Seguimiento 2"
+                 Keyboard="Numeric" 
+                 BackgroundColor="White"/>
+        
+       
+        <Entry x:Name="txtExamen2"
+                 Placeholder="Ingresa la nota del Examen 2"
+                 Keyboard="Numeric" 
+                 BackgroundColor="White"/>
+         <Label Text="Fecha"
+             TextColor="Black"/>
+            <DatePicker x:Name="dpFecha"
+         Format="MM/dd/YYYY"/>
+        <Button x:Name="btnCalcular"
+        Text="Calcular"
+        Background="Blue"
+        TextColor="White"
+        CornerRadius="10"
+        HeightRequest="50"
+        FontAttributes="Bold"
+        Clicked="btnCalcular_Clicked"/>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
